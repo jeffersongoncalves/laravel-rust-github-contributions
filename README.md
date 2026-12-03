@@ -2,6 +2,10 @@
 
 # Laravel Rust GitHub Contributions
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-contributions/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-contributions/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-contributions/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-github-contributions?style=flat-square)](LICENSE.md)
+
 A user's GitHub contribution calendar for [Laravel for Rust](https://laravel.com/rust). One GraphQL call becomes a flat list of levels from 0 to 4, ordered week by week and Sunday to Saturday (the order GitHub draws its heatmap in). Results are cached per login. Failures return an empty calendar instead of an error and are never cached. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-github-contributions](https://github.com/jeffersongoncalves/laravel-github-contributions). The cache lives in process memory.
