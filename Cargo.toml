@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-github-contributions"
+name = "jeffersongoncalves-laravel-rust-github-contributions"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "GitHub contribution calendar for Laravel for Rust: GraphQL to hea
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-github-contributions"
 keywords = ["laravel", "github", "contributions", "heatmap", "graphql"]
+
+[lib]
+name = "laravel_rust_github_contributions"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
